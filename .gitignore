@@ -1,0 +1,28 @@
+# Кэш и временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# Pytest
+.pytest_cache/
+
+# IDE и редакторы
+.vscode/
+.idea/
+
+# Allure
+reports/
+allure-report/
+
+# Браузерные драйверы
+chromedriver.exe
+geckodriver.exe
+
+# OS
+Thumbs.db
+desktop.ini
